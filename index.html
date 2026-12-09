@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goodness Grove — Premium Dry Fruits, Dates &amp; Healthy Foods | AMU Aligarh</title>
+  <meta name="description" content="Goodness Grove — 100% Natural &amp; Pure dry fruits, Arabian dates, walnuts, almonds, pistachios, breakfast blends &amp; Dubai Chocolate. Aligarh Muslim University • All India Delivery." />
+  <meta name="theme-color" content="#0B2E1B" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Goodness Grove — Premium Dry Fruits, Dates &amp; Healthy Foods" />
+  <meta property="og:description" content="Explore 26 handpicked dry fruits, Arabian dates, Talbina &amp; Dubai Chocolate. Direct WhatsApp ordering from AMU Aligarh with All India Delivery." />
+  <meta property="og:image" content="images/og-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              950: '#071F12',
+              900: '#0B2E1B',
+              800: '#124228',
+              700: '#1A5936',
+              100: '#E8F2EC',
+              50: '#F3F8F5'
+            },
+            gold: {
+              600: '#A67C23',
+              500: '#C89E3A',
+              400: '#DFBE62',
+              300: '#EED68C',
+              200: '#F5E4A8',
+              100: '#FBF4DE',
+              50: '#FDFBF3'
+            },
+            cream: {
+              100: '#F5EFE0',
+              50: '#FAF7F0'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="antialiased selection:bg-gold-300 selection:text-forest-950">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-forest-950 text-gold-300 text-xs sm:text-sm py-2 px-4 border-b border-forest-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-400 shrink-0"></i>
+        <span>Aligarh Muslim University &bull; <strong class="text-white font-medium">All India Delivery Available</strong></span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+916399768432" class="hover:text-white transition-colors inline-flex items-center gap-1">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-400"></i>
+          <span>+91 63997 68432</span>
+        </a>
+        <span class="text-forest-700 hidden sm:inline">|</span>
+        <a href="tel:+919548809468" class="hover:text-white transition-colors hidden sm:inline-flex items-center gap-1">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-400"></i>
+          <span>+91 95488 09468</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-40 bg-forest-900/95 backdrop-blur-md border-b border-gold-500/25 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-gold-300 via-gold-400 to-gold-600 flex items-center justify-center shadow-md">
+          <i data-lucide="sprout" class="w-6 h-6 text-forest-950"></i>
+        </div>
+        <div>
+          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight gold-gradient-text leading-none">Goodness Grove</span>
+          <span class="block text-[11px] sm:text-xs text-gold-100/80 italic mt-0.5">Nature's Goodness, Shared with Everyone</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gold-100/90">
+        <a href="#catalog" class="hover:text-gold-300 transition-colors">All Products</a>
+        <a href="#why-us" class="hover:text-gold-300 transition-colors">Why Goodness Grove</a>
+        <a href="#how-to-order" class="hover:text-gold-300 transition-colors">How to Order</a>
+        <a href="#contact" class="hover:text-gold-300 transition-colors">Contact Seller</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="openBasketBtn" type="button" class="relative inline-flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-forest-800 hover:bg-forest-700 text-white border border-gold-400/35 text-sm font-medium transition-colors">
+          <i data-lucide="shopping-bag" class="w-4 h-4 text-gold-300"></i>
+          <span class="hidden sm:inline">Inquiry List</span>
+          <span id="basketCountBadge" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-gold-400 text-forest-950 text-xs font-bold">0</span>
+        </button>
+
+        <button id="openQuickContactBtn" type="button" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-forest-950 text-sm font-semibold shadow-sm transition-all">
+          <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+          <span>Order Now</span>
+        </button>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle menu" class="md:hidden p-2 rounded-lg text-gold-200 hover:bg-forest-800">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-forest-950 border-t border-forest-800 px-4 py-3 space-y-2 text-sm text-gold-100">
+      <a href="#catalog" class="mobile-nav-link block py-2 px-3 rounded-lg hover:bg-forest-800">All 26 Products</a>
+      <a href="#why-us" class="mobile-nav-link block py-2 px-3 rounded-lg hover:bg-forest-800">Why Goodness Grove</a>
+      <a href="#how-to-order" class="mobile-nav-link block py-2 px-3 rounded-lg hover:bg-forest-800">How to Order</a>
+      <a href="#contact" class="mobile-nav-link block py-2 px-3 rounded-lg hover:bg-forest-800">Contact Seller</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative bg-forest-900 overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="images/hero-banner.jpg" alt="Goodness Grove premium dry fruits, dates, walnuts, pistachios, almonds and honey" class="w-full h-full object-cover object-center opacity-35" />
+      <div class="absolute inset-0 bg-gradient-to-r from-forest-950 via-forest-900/90 to-forest-950/65"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-800/90 border border-gold-400/40 text-gold-300 text-xs sm:text-sm font-medium">
+            <i data-lucide="sparkles" class="w-4 h-4 text-gold-400"></i>
+            <span>Eat Healthy... Live Healthy...</span>
+            <span class="text-forest-700">&bull;</span>
+            <span class="text-white">26 Handpicked Items</span>
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight">
+            Premium Quality <span class="gold-gradient-text">Dry Fruits, Dates</span> &amp; Healthy Foods
+          </h1>
+
+          <p class="text-gold-100/85 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Pure, hand-selected nuts, Arabian dates, wholesome breakfast blends, and gourmet treats — available from <strong class="text-white font-semibold">Aligarh Muslim University</strong> with fast <strong class="text-white font-semibold">All India Delivery</strong>. Browse below and contact us directly on WhatsApp or Call for today's freshest rates.
+          </p>
+
+          <!-- Instant Hero Search -->
+          <div class="max-w-xl">
+            <form id="heroSearchForm" class="relative flex items-center" role="search">
+              <i data-lucide="search" class="w-5 h-5 text-forest-700 absolute left-4 pointer-events-none"></i>
+              <input
+                id="heroSearchInput"
+                type="search"
+                enterkeyhint="search"
+                autocomplete="off"
+                placeholder="Search Walnut, Badam, Ajwa, Medjool, Talbina, Dubai Chocolate..."
+                class="w-full pl-12 pr-24 py-3.5 sm:py-4 rounded-2xl bg-white text-forest-950 placeholder-slate-400 text-sm sm:text-base shadow-lg focus:outline-none focus:ring-2 focus:ring-gold-400"
+              />
+              <button id="heroSearchBtn" type="submit" class="absolute right-2 px-4 py-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-sm font-semibold transition-colors">
+                Find
+              </button>
+            </form>
+            <div class="flex flex-wrap items-center gap-2 mt-3 text-xs text-gold-200/80">
+              <span>Popular:</span>
+              <button type="button" data-quick-search="Ajwa" class="quick-search-chip px-2.5 py-1 rounded-full bg-forest-800/80 hover:bg-forest-700 border border-gold-400/25 text-gold-200 transition-colors">Ajwa</button>
+              <button type="button" data-quick-search="Dubai Chocolate" class="quick-search-chip px-2.5 py-1 rounded-full bg-forest-800/80 hover:bg-forest-700 border border-gold-400/25 text-gold-200 transition-colors">Dubai Chocolate</button>
+              <button type="button" data-quick-search="Badam" class="quick-search-chip px-2.5 py-1 rounded-full bg-forest-800/80 hover:bg-forest-700 border border-gold-400/25 text-gold-200 transition-colors">Badam</button>
+              <button type="button" data-quick-search="Talbina" class="quick-search-chip px-2.5 py-1 rounded-full bg-forest-800/80 hover:bg-forest-700 border border-gold-400/25 text-gold-200 transition-colors">Talbina</button>
+              <button type="button" data-quick-search="Akhrot" class="quick-search-chip px-2.5 py-1 rounded-full bg-forest-800/80 hover:bg-forest-700 border border-gold-400/25 text-gold-200 transition-colors">Akhrot</button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#catalog" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-forest-950 font-semibold text-sm sm:text-base shadow-lg transition-all">
+              <span>Explore All 26 Items</span>
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-forest-800/90 hover:bg-forest-700 text-white border border-gold-400/35 font-semibold text-sm sm:text-base transition-all">
+              <i data-lucide="phone-call" class="w-4 h-4 text-gold-300"></i>
+              <span>Contact Seller Directly</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5 hidden lg:block">
+          <div class="relative rounded-3xl overflow-hidden border-2 border-gold-400/40 shadow-2xl bg-forest-950">
+            <img src="images/hero-banner.jpg" alt="Assorted dry fruits and honey in wooden bowls" class="w-full h-80 object-cover" />
+            <div class="p-5 bg-gradient-to-t from-forest-950 via-forest-950/95 to-forest-900/90 border-t border-gold-500/25">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="font-serif text-lg font-bold text-gold-300">Order Now &amp; Experience the Goodness!</p>
+                  <p class="text-xs text-gold-100/75 mt-1">Direct WhatsApp &amp; Phone orders — Retail, Family Packs &amp; Bulk</p>
+                </div>
+                <span class="shrink-0 px-3 py-1.5 rounded-lg bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-semibold">100% Pure</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Strip (Matches Poster Badges) -->
+  <section id="why-us" class="bg-white border-b border-cream-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-cream-50 border border-cream-100">
+          <div class="w-11 h-11 rounded-xl bg-forest-900 text-gold-300 flex items-center justify-center shrink-0">
+            <i data-lucide="leaf" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-forest-950 text-sm">100% Natural &amp; Pure</p>
+            <p class="text-xs text-slate-600">Fresh, unblended harvest</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-cream-50 border border-cream-100">
+          <div class="w-11 h-11 rounded-xl bg-forest-900 text-gold-300 flex items-center justify-center shrink-0">
+            <i data-lucide="badge-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-forest-950 text-sm">Premium Quality</p>
+            <p class="text-xs text-slate-600">Hand-graded select lots</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-cream-50 border border-cream-100">
+          <div class="w-11 h-11 rounded-xl bg-forest-900 text-gold-300 flex items-center justify-center shrink-0">
+            <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-forest-950 text-sm">Good for Your Health</p>
+            <p class="text-xs text-slate-600">Daily nutrition &amp; energy</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-cream-50 border border-cream-100">
+          <div class="w-11 h-11 rounded-xl bg-forest-900 text-gold-300 flex items-center justify-center shrink-0">
+            <i data-lucide="truck" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-semibold text-forest-950 text-sm">All India Delivery</p>
+            <p class="text-xs text-slate-600">From AMU Aligarh nationwide</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog Section -->
+  <main id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-widest text-gold-600">Complete Store Catalog</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-950 mt-1">Explore Our 26 Specialties</h2>
+        <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+          Filter by category, search any item, pick your preferred pack size, and inquire instantly on WhatsApp or Phone—or add multiple items to your Inquiry List to order together.
+        </p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="toggleFavoritesFilterBtn" type="button" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-cream-100 hover:border-gold-400 text-forest-900 text-sm font-medium shadow-sm transition-colors">
+          <i data-lucide="heart" class="w-4 h-4 text-rose-500"></i>
+          <span>Saved (<span id="favCountBadge">0</span>)</span>
+        </button>
+        <select id="sortSelect" aria-label="Sort products" class="px-3.5 py-2.5 rounded-xl bg-white border border-cream-100 hover:border-gold-400 text-forest-900 text-sm font-medium shadow-sm focus:outline-none focus:ring-2 focus:ring-gold-400">
+          <option value="featured">Sort: Poster Order</option>
+          <option value="az">Sort: Name (A–Z)</option>
+          <option value="za">Sort: Name (Z–A)</option>
+          <option value="category">Sort: Category</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Search + Category Filter Bar -->
+    <div class="bg-white rounded-2xl border border-cream-100 p-4 shadow-sm mb-8 space-y-4">
+      <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
+        <form id="catalogSearchForm" class="relative flex-1 flex items-center" role="search">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input
+            id="catalogSearchInput"
+            type="search"
+            enterkeyhint="search"
+            autocomplete="off"
+            placeholder="Filter by name (e.g. Badam, Pista, Dates, Akhrot, Kishmish, Makhana, Chocolate...)"
+            class="w-full pl-10 pr-24 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-sm text-forest-950 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white transition-all"
+          />
+          <button id="clearSearchBtn" type="button" aria-label="Clear search" class="hidden absolute right-16 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-forest-900">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+          <button id="catalogSearchBtn" type="submit" class="absolute right-1.5 top-1/2 -translate-y-1/2 px-3 py-1.5 rounded-lg bg-forest-900 hover:bg-forest-800 text-gold-300 text-xs font-semibold transition-colors">
+            Find
+          </button>
+        </form>
+        <div class="text-xs sm:text-sm text-slate-600 flex items-center justify-between sm:justify-end gap-3 px-1">
+          <span>Showing <strong id="visibleCount" class="text-forest-900">26</strong> of 26 items</span>
+          <button id="resetFiltersBtn" type="button" class="hidden text-gold-600 hover:text-forest-900 font-semibold underline underline-offset-2">Reset all</button>
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Product categories">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-6">
+      <!-- Populated by JS -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden text-center py-16 px-6 bg-white rounded-3xl border border-cream-100">
+      <div class="w-14 h-14 rounded-2xl bg-cream-50 text-gold-600 flex items-center justify-center mx-auto mb-4">
+        <i data-lucide="search-x" class="w-7 h-7"></i>
+      </div>
+      <h3 class="font-serif text-xl font-bold text-forest-950">No matching products found</h3>
+      <p class="text-slate-600 text-sm mt-1 max-w-md mx-auto">Try searching with another spelling (like "Badam", "Akhrot", "Dates", or "Kishmish") or clear your filters to browse all 26 items.</p>
+      <button id="emptyResetBtn" type="button" class="mt-5 px-5 py-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-sm font-semibold transition-colors">
+        Show All 26 Items
+      </button>
+    </div>
+  </main>
+
+  <!-- How to Order Section -->
+  <section id="how-to-order" class="bg-forest-900 text-white py-14 sm:py-16 border-y border-gold-500/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Simple Direct Ordering</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Order in 3 Quick Steps</h2>
+        <p class="text-gold-100/80 text-sm sm:text-base mt-2">No complicated checkout or sign-ups—connect directly with the seller for fresh stock confirmation and best daily prices.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-forest-800/70 border border-gold-400/20">
+          <div class="w-10 h-10 rounded-xl bg-gold-400 text-forest-950 font-bold flex items-center justify-center mb-4">1</div>
+          <h3 class="font-serif text-xl font-bold text-gold-200">Pick Your Items</h3>
+          <p class="text-sm text-gold-100/80 mt-2 leading-relaxed">Browse all 26 dry fruits, dates, seeds, and healthy foods. Select pack sizes (250g, 500g, 1 kg, or Bulk) and add them to your Inquiry List.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-forest-800/70 border border-gold-400/20">
+          <div class="w-10 h-10 rounded-xl bg-gold-400 text-forest-950 font-bold flex items-center justify-center mb-4">2</div>
+          <h3 class="font-serif text-xl font-bold text-gold-200">Tap WhatsApp or Call</h3>
+          <p class="text-sm text-gold-100/80 mt-2 leading-relaxed">Send your pre-filled item list directly to <strong class="text-white">+91 63997 68432</strong> or <strong class="text-white">+91 95488 09468</strong> in one click—no typing required.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-forest-800/70 border border-gold-400/20">
+          <div class="w-10 h-10 rounded-xl bg-gold-400 text-forest-950 font-bold flex items-center justify-center mb-4">3</div>
+          <h3 class="font-serif text-xl font-bold text-gold-200">Confirm &amp; Receive</h3>
+          <p class="text-sm text-gold-100/80 mt-2 leading-relaxed">Get today's best price, confirm your order directly with Goodness Grove, and enjoy local pickup/delivery near AMU or All India shipping.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Seller Contact Section -->
+  <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <!-- Seller Contact Cards -->
+      <div class="lg:col-span-7 space-y-6">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-gold-600">Talk to the Seller</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-950 mt-1">Contact Goodness Grove</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Reach out on either of our official numbers for today's price list, gift hampers, bulk orders, or custom dry fruit mixes.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <!-- Contact 1 -->
+          <div class="p-5 rounded-2xl bg-white border border-cream-100 shadow-sm space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-full bg-forest-50 text-forest-800 text-xs font-semibold">Seller Line 1</span>
+              <button type="button" data-copy="+91 63997 68432" class="copy-num-btn text-xs text-slate-500 hover:text-forest-900 inline-flex items-center gap-1">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+            <div>
+              <p class="font-serif text-xl font-bold text-forest-950">+91 63997 68432</p>
+              <p class="text-xs text-slate-500 mt-0.5">WhatsApp &amp; Direct Call</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="https://wa.me/916399768432?text=Hello%20Goodness%20Grove!%20I%20would%20like%20to%20inquire%20about%20your%20dry%20fruits%20and%20dates." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs sm:text-sm font-semibold transition-colors">
+                <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="tel:+916399768432" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-xs sm:text-sm font-semibold transition-colors">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>Call Now</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact 2 -->
+          <div class="p-5 rounded-2xl bg-white border border-cream-100 shadow-sm space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-full bg-gold-100 text-gold-600 text-xs font-semibold">Seller Line 2</span>
+              <button type="button" data-copy="+91 95488 09468" class="copy-num-btn text-xs text-slate-500 hover:text-forest-900 inline-flex items-center gap-1">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+            <div>
+              <p class="font-serif text-xl font-bold text-forest-950">+91 95488 09468</p>
+              <p class="text-xs text-slate-500 mt-0.5">WhatsApp &amp; Direct Call</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+              <a href="https://wa.me/919548809468?text=Hello%20Goodness%20Grove!%20I%20would%20like%20to%20inquire%20about%20your%20dry%20fruits%20and%20dates." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs sm:text-sm font-semibold transition-colors">
+                <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="tel:+919548809468" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-xs sm:text-sm font-semibold transition-colors">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>Call Now</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Location & Delivery Card -->
+        <div class="p-5 rounded-2xl bg-forest-50 border border-forest-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-forest-900 text-gold-300 flex items-center justify-center shrink-0">
+              <i data-lucide="map-pin" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-semibold text-forest-950">Aligarh Muslim University</p>
+              <p class="text-sm text-slate-600 mt-0.5">Aligarh, Uttar Pradesh &bull; Fast All India Delivery</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-forest-100 text-forest-800 text-xs font-semibold shrink-0">
+            <i data-lucide="package-check" class="w-3.5 h-3.5 text-gold-600"></i>
+            <span>Hygienically Packed</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Quick Custom Inquiry Form -->
+      <div class="lg:col-span-5 bg-white rounded-3xl border border-cream-100 shadow-sm p-6 sm:p-7">
+        <h3 class="font-serif text-2xl font-bold text-forest-950">Send a Quick Inquiry</h3>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">Need a custom assortment, festival gift box, or bulk quote? Fill this in and send straight to WhatsApp.</p>
+
+        <form id="generalInquiryForm" class="mt-5 space-y-4">
+          <div>
+            <label for="inqName" class="block text-xs font-semibold text-forest-900 mb-1.5">Your Name</label>
+            <input id="inqName" type="text" required placeholder="e.g. Aarif Khan" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="inqCity" class="block text-xs font-semibold text-forest-900 mb-1.5">City / Area</label>
+              <input id="inqCity" type="text" placeholder="e.g. AMU / Aligarh" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white" />
+            </div>
+            <div>
+              <label for="inqSeller" class="block text-xs font-semibold text-forest-900 mb-1.5">Send To</label>
+              <select id="inqSeller" class="w-full px-3 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white">
+                <option value="916399768432">+91 63997 68432</option>
+                <option value="919548809468">+91 95488 09468</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="inqMessage" class="block text-xs font-semibold text-forest-900 mb-1.5">Items or Question</label>
+            <textarea id="inqMessage" rows="3" required placeholder="e.g. Please share prices for 1kg Gurbandi Badam, 500g Ajwa Dates, and 2 Dubai Chocolates." class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-sm focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white resize-none"></textarea>
+          </div>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-sm shadow-sm transition-colors">
+            <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+            <span>Send Inquiry on WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-forest-950 text-gold-100/80 border-t border-gold-500/20 pb-20 sm:pb-10 pt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-serif text-2xl font-bold gold-gradient-text">Goodness Grove</p>
+        <p class="text-xs italic text-gold-200/75 mt-1">— A Healthier Choice for a Better Tomorrow —</p>
+      </div>
+      <div class="text-xs sm:text-sm space-y-1 sm:text-right">
+        <p class="text-white font-medium">Aligarh Muslim University &bull; All India Delivery</p>
+        <p>Contact: <a href="tel:+916399768432" class="text-gold-300 hover:underline">+91 63997 68432</a> &nbsp;|&nbsp; <a href="tel:+919548809468" class="text-gold-300 hover:underline">+91 95488 09468</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Sticky Bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-30 bg-forest-950/95 backdrop-blur-md border-t border-gold-500/30 px-3 py-2.5 flex items-center gap-2">
+    <a href="tel:+916399768432" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-forest-800 text-gold-200 text-xs font-semibold">
+      <i data-lucide="phone" class="w-4 h-4"></i>
+      <span>Call Seller</span>
+    </a>
+    <button id="mobileOpenBasketBtn" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 text-forest-950 text-xs font-bold">
+      <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+      <span>Inquiry List (<span id="mobileBasketCount">0</span>)</span>
+    </button>
+  </div>
+
+  <!-- Single-Item Quick Inquiry Modal -->
+  <div id="itemModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-forest-950/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-gold-400/40 animate-fade">
+      <div class="relative h-48 bg-forest-900">
+        <img id="modalImage" src="" alt="" class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-forest-950/85 via-forest-950/20 to-transparent"></div>
+        <button id="closeItemModalBtn" type="button" aria-label="Close modal" class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-forest-950/75 hover:bg-forest-950 text-white flex items-center justify-center transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <div class="absolute bottom-3.5 left-5 right-5">
+          <span id="modalCategory" class="inline-block px-2.5 py-0.5 rounded-full bg-gold-400 text-forest-950 text-[11px] font-bold uppercase tracking-wide"></span>
+          <h3 id="modalTitle" class="font-serif text-2xl font-bold text-white mt-1"></h3>
+        </div>
+      </div>
+
+      <div class="p-5 sm:p-6 space-y-5">
+        <p id="modalDesc" class="text-sm text-slate-600 leading-relaxed"></p>
+
+        <!-- Pack Size & Qty -->
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-forest-900 mb-1.5">Preferred Pack Size</label>
+            <div id="modalPackOptions" class="grid grid-cols-2 gap-1.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-forest-900 mb-1.5">Quantity (Packs)</label>
+            <div class="flex items-center border border-cream-100 rounded-xl bg-cream-50 h-10 overflow-hidden">
+              <button id="modalQtyMinus" type="button" class="w-10 h-full flex items-center justify-center text-forest-900 hover:bg-cream-100 font-bold">−</button>
+              <span id="modalQtyValue" class="flex-1 text-center text-sm font-bold text-forest-950">1</span>
+              <button id="modalQtyPlus" type="button" class="w-10 h-full flex items-center justify-center text-forest-900 hover:bg-cream-100 font-bold">+</button>
+            </div>
+            <p class="text-[11px] text-slate-500 mt-1.5">Rate shared directly by seller</p>
+          </div>
+        </div>
+
+        <!-- Choose Seller Number -->
+        <div class="p-3.5 rounded-2xl bg-cream-50 border border-cream-100 space-y-2.5">
+          <p class="text-xs font-semibold text-forest-900">Contact Seller for This Item:</p>
+          <div class="grid sm:grid-cols-2 gap-2.5">
+            <a id="modalWa1" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-semibold transition-colors">
+              <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+              <span>WhatsApp: 63997 68432</span>
+            </a>
+            <a id="modalWa2" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-semibold transition-colors">
+              <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+              <span>WhatsApp: 95488 09468</span>
+            </a>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-2.5">
+            <a href="tel:+916399768432" class="inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-white border border-cream-100 hover:border-gold-400 text-forest-900 text-xs font-semibold transition-colors">
+              <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-600"></i>
+              <span>Call +91 63997 68432</span>
+            </a>
+            <a href="tel:+919548809468" class="inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-white border border-cream-100 hover:border-gold-400 text-forest-900 text-xs font-semibold transition-colors">
+              <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-600"></i>
+              <span>Call +91 95488 09468</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5 pt-1">
+          <button id="modalAddToBasketBtn" type="button" class="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-sm font-semibold transition-colors">
+            <i data-lucide="plus-circle" class="w-4 h-4"></i>
+            <span>Add to Inquiry List</span>
+          </button>
+          <button id="modalCopyMsgBtn" type="button" class="inline-flex items-center justify-center gap-1.5 py-3 px-4 rounded-xl bg-cream-50 hover:bg-cream-100 border border-cream-100 text-forest-900 text-sm font-semibold transition-colors">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>Copy</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Inquiry Basket Drawer -->
+  <div id="basketOverlay" class="hidden fixed inset-0 z-50 bg-forest-950/65 backdrop-blur-sm">
+    <aside id="basketDrawer" class="fixed right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col">
+      <!-- Drawer Header -->
+      <div class="px-5 py-4 bg-forest-900 text-white flex items-center justify-between border-b border-gold-500/25">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5 text-gold-300"></i>
+          <div>
+            <h3 class="font-serif text-lg font-bold leading-none">Your Inquiry List</h3>
+            <p class="text-[11px] text-gold-200/80 mt-0.5">Combine multiple items into one seller message</p>
+          </div>
+        </div>
+        <button id="closeBasketBtn" type="button" aria-label="Close inquiry list" class="p-1.5 rounded-lg hover:bg-forest-800 text-gold-200">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Unified Scroll Body: Items followed IMMEDIATELY by Contact & Order Controls -->
+      <div class="flex-1 overflow-y-auto overscroll-contain bg-cream-50">
+        <!-- Drawer Items -->
+        <div id="basketItemsContainer" class="p-4 sm:p-5 space-y-2.5">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Order & Contact Box directly below items -->
+        <div id="basketFooter" class="mx-4 sm:mx-5 mb-6 p-4 rounded-2xl bg-white border border-gold-400/50 shadow-sm space-y-3.5">
+          <div class="flex items-center justify-between gap-2 pb-2 border-b border-cream-100">
+            <p class="text-xs font-bold text-forest-950">Ready to Order? Enter Details &amp; Send</p>
+            <span id="basketSummaryPill" class="px-2 py-0.5 rounded-full bg-forest-100 text-forest-800 text-[11px] font-bold">0 packs</span>
+          </div>
+
+          <div class="space-y-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <input id="basketCustomerName" type="text" placeholder="Your Name (optional)" class="w-full px-3 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-xs focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white" />
+              <input id="basketCustomerPhone" type="tel" placeholder="Your Phone (optional)" class="w-full px-3 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-xs focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white" />
+            </div>
+            <input id="basketCustomerCity" type="text" placeholder="Delivery Address / City / AMU Hall (optional)" class="w-full px-3 py-2.5 rounded-xl bg-cream-50 border border-cream-100 text-xs focus:outline-none focus:ring-2 focus:ring-gold-400 focus:bg-white" />
+          </div>
+
+          <div class="space-y-2">
+            <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Order Directly on WhatsApp</p>
+            <div class="grid grid-cols-2 gap-2.5">
+              <button id="sendBasketWa1" type="button" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold shadow-sm transition-colors">
+                <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+                <span>63997 68432</span>
+              </button>
+              <button id="sendBasketWa2" type="button" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold shadow-sm transition-colors">
+                <svg viewBox="0 0 32 32" fill="currentColor" class="w-4 h-4 shrink-0" aria-hidden="true"><path d="M16.002 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.356.615 4.656 1.784 6.682L2.667 29.333l6.82-1.788A13.28 13.28 0 0 0 16.002 29.333C23.363 29.333 29.333 23.363 29.333 16S23.363 2.667 16.002 2.667zm0 24.42c-2.192 0-4.337-.588-6.208-1.701l-.445-.264-4.047 1.061 1.08-3.946-.29-.462A11.04 11.04 0 0 1 4.913 16c0-6.115 4.974-11.088 11.089-11.088 2.962 0 5.746 1.154 7.84 3.249a11.02 11.02 0 0 1 3.246 7.839c0 6.115-4.974 11.087-11.086 11.087zm6.08-8.304c-.333-.167-1.97-.972-2.275-1.083-.305-.111-.528-.167-.75.167-.222.333-.861 1.083-1.055 1.306-.195.222-.389.25-.722.083-.333-.167-1.407-.519-2.68-1.653-.991-.884-1.66-1.976-1.854-2.31-.195-.333-.021-.513.146-.679.15-.149.333-.389.5-.583.166-.195.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.75-1.806-1.028-2.473-.27-.649-.545-.561-.75-.571l-.639-.011c-.222 0-.583.083-.889.417-.305.333-1.166 1.139-1.166 2.778s1.194 3.222 1.361 3.445c.167.222 2.35 3.589 5.694 5.033.796.344 1.417.549 1.901.703.799.254 1.526.218 2.1.132.641-.096 1.97-.806 2.248-1.584.278-.778.278-1.445.195-1.584-.084-.139-.306-.222-.639-.389z"/></svg>
+                <span>95488 09468</span>
+              </button>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-0.5">
+              <a href="tel:+916399768432" class="inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-xs font-semibold transition-colors">
+                <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                <span>Call 63997 68432</span>
+              </a>
+              <a href="tel:+919548809468" class="inline-flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-xs font-semibold transition-colors">
+                <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                <span>Call 95488 09468</span>
+              </a>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <button id="copyBasketBtn" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-cream-50 hover:bg-cream-100 border border-cream-100 text-forest-900 text-xs font-semibold transition-colors">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy Order Text</span>
+              </button>
+              <button id="clearBasketBtn" type="button" class="py-2 px-3 rounded-xl text-rose-600 hover:bg-rose-50 text-xs font-semibold transition-colors">
+                Clear All
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-20 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-forest-950 text-gold-200 border border-gold-400/40 shadow-xl text-sm font-medium flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400"></i>
+    <span id="toastMessage">Done</span>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
