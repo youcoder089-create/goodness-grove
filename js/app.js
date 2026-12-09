@@ -182,45 +182,47 @@
       const isListed = inBasketCount > 0;
       const justAdded = state.lastAddedId === product.id;
 
+      const packItem = state.basket.find(b => b.id === product.id && b.packSize === selectedPack);
+      const packQty = packItem ? packItem.qty : 0;
+
       return `
         <article class="card-hover rounded-2xl overflow-hidden flex flex-col border-2 ${
           isListed
             ? 'border-emerald-600 ring-2 ring-emerald-500/20 bg-emerald-50/35 shadow-md'
             : 'border-cream-100 bg-white'
         } ${justAdded ? 'card-just-added' : ''}">
-          <div class="relative aspect-[16/10] bg-cream-100 overflow-hidden group cursor-pointer open-modal-trigger" data-id="${product.id}">
+          <div class="relative aspect-[16/11] bg-cream-100 overflow-hidden group cursor-pointer open-modal-trigger" data-id="${product.id}">
             <img src="${product.image}" alt="${product.name}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-forest-950/85 text-gold-300 text-[11px] font-semibold">
+            <span class="hidden sm:inline-block absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-forest-950/85 text-gold-300 text-[11px] font-semibold">
               ${product.category}
             </span>
             ${isListed ? `
-              <span class="absolute bottom-2.5 left-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-600 text-white text-[11px] font-bold shadow-md">
+              <span class="absolute bottom-2 left-2 inline-flex items-center gap-1 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-emerald-600 text-white text-[10px] sm:text-[11px] font-bold shadow-md">
                 ${ICONS.check}
-                <span>In Your List (${inBasketCount})</span>
+                <span>In Cart (${inBasketCount})</span>
               </span>
             ` : ''}
             <button
               type="button"
               aria-label="Save ${product.name}"
               data-fav-id="${product.id}"
-              class="fav-btn absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/95 hover:bg-white shadow-sm flex items-center justify-center transition-colors"
+              class="fav-btn absolute top-2 right-2 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/95 hover:bg-white shadow-sm flex items-center justify-center transition-colors"
             >
               ${isFav ? ICONS.heartFilled : ICONS.heartOutline}
             </button>
           </div>
 
-          <div class="p-4 flex-1 flex flex-col">
-            <div class="flex items-start justify-between gap-2">
-              <h3 class="font-serif text-lg font-bold text-forest-950 leading-snug cursor-pointer hover:text-forest-700 open-modal-trigger" data-id="${product.id}">
+          <div class="p-2.5 sm:p-4 flex-1 flex flex-col">
+            <div class="flex items-start justify-between gap-1.5">
+              <h3 class="font-serif text-sm sm:text-lg font-bold text-forest-950 leading-snug cursor-pointer hover:text-forest-700 open-modal-trigger line-clamp-2" data-id="${product.id}">
                 ${product.name}
               </h3>
-              ${isListed ? `<span class="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 text-[11px] font-bold">${ICONS.check}<span>${inBasketCount}</span></span>` : ''}
             </div>
-            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed flex-1">${product.tagline}</p>
+            <p class="hidden sm:block text-xs text-slate-600 mt-1.5 leading-relaxed flex-1">${product.tagline}</p>
 
             <!-- Pack Size Pills -->
-            <div class="mt-3.5 pt-3 border-t border-cream-100">
-              <div class="flex items-center justify-between text-[11px] text-slate-500 mb-1.5">
+            <div class="mt-2 sm:mt-3.5 pt-2 sm:pt-3 border-t border-cream-100">
+              <div class="hidden sm:flex items-center justify-between text-[11px] text-slate-500 mb-1.5">
                 <span>Pack size:</span>
                 <span class="text-forest-800 font-medium">Ask for today's rate</span>
               </div>
@@ -230,7 +232,7 @@
                     type="button"
                     data-pack-prod="${product.id}"
                     data-pack-size="${sz}"
-                    class="pack-pill py-1 rounded-lg text-[11px] font-semibold transition-colors ${
+                    class="pack-pill py-1 rounded-md sm:rounded-lg text-[10px] sm:text-[11px] font-semibold transition-colors ${
                       selectedPack === sz
                         ? 'bg-forest-900 text-gold-300'
                         : 'bg-cream-50 text-slate-600 hover:bg-cream-100'
@@ -240,27 +242,31 @@
               </div>
             </div>
 
-            <!-- Card Actions -->
-            <div class="grid grid-cols-2 gap-2 mt-3.5">
-              <button
-                type="button"
-                data-add-id="${product.id}"
-                class="add-basket-btn inline-flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl text-xs font-semibold transition-colors ${
-                  isListed
-                    ? 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm'
-                    : 'bg-cream-50 hover:bg-cream-100 border border-cream-100 text-forest-900'
-                }"
-              >
-                ${isListed ? ICONS.check : ICONS.plus}
-                <span>${isListed ? 'Added (+1)' : 'Add to List'}</span>
-              </button>
+            <!-- Shopping App Actions: Add to Cart (or - qty + stepper) + WhatsApp Inquire -->
+            <div class="mt-2.5 sm:mt-3.5 space-y-1.5 sm:space-y-0 sm:grid sm:grid-cols-2 sm:gap-2">
+              ${packQty > 0 ? `
+                <div class="flex items-center justify-between rounded-xl bg-emerald-600 text-white font-bold overflow-hidden shadow-sm h-9 sm:h-10">
+                  <button type="button" data-card-dec="${product.id}" class="card-dec-btn w-8 sm:w-9 h-full flex items-center justify-center hover:bg-emerald-700 text-sm">−</button>
+                  <span class="text-xs font-bold">${packQty}</span>
+                  <button type="button" data-add-id="${product.id}" class="add-basket-btn w-8 sm:w-9 h-full flex items-center justify-center hover:bg-emerald-700 text-sm">+</button>
+                </div>
+              ` : `
+                <button
+                  type="button"
+                  data-add-id="${product.id}"
+                  class="add-basket-btn w-full inline-flex items-center justify-center gap-1 py-2 sm:py-2.5 px-2 rounded-xl bg-gradient-to-r from-gold-400 to-gold-500 hover:from-gold-300 hover:to-gold-400 text-forest-950 text-[11px] sm:text-xs font-bold shadow-sm transition-colors"
+                >
+                  ${ICONS.plus}
+                  <span>Add to Cart</span>
+                </button>
+              `}
               <button
                 type="button"
                 data-id="${product.id}"
-                class="open-modal-trigger inline-flex items-center justify-center gap-1.5 py-2.5 px-2.5 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-xs font-semibold transition-colors"
+                class="open-modal-trigger w-full inline-flex items-center justify-center gap-1 py-2 sm:py-2.5 px-2 rounded-xl bg-forest-900 hover:bg-forest-800 text-gold-300 text-[11px] sm:text-xs font-semibold transition-colors"
               >
                 ${ICONS.whatsapp}
-                <span>Inquire</span>
+                <span>Order / Ask</span>
               </button>
             </div>
           </div>
@@ -301,6 +307,22 @@
       });
     });
 
+    grid.querySelectorAll('.card-dec-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.cardDec;
+        const pack = state.selectedPackByProduct[id] || '500g';
+        const idx = state.basket.findIndex(b => b.id === id && b.packSize === pack);
+        if (idx !== -1) {
+          state.basket[idx].qty -= 1;
+          if (state.basket[idx].qty <= 0) state.basket.splice(idx, 1);
+          saveState();
+          updateCounters();
+          renderProducts();
+          renderBasket();
+        }
+      });
+    });
+
     grid.querySelectorAll('.open-modal-trigger').forEach(el => {
       el.addEventListener('click', () => openItemModal(el.dataset.id));
     });
@@ -320,7 +342,7 @@
     updateCounters(true);
     renderProducts();
     renderBasket();
-    showToast(`Added ${prod ? prod.name : 'item'} (${packSize}) to Inquiry List`);
+    showToast(`Added ${prod ? prod.name : 'item'} (${packSize}) to Cart`);
     setTimeout(() => {
       if (state.lastAddedId === id) state.lastAddedId = null;
     }, 520);
@@ -356,7 +378,7 @@
           <div class="w-14 h-14 rounded-2xl bg-white border border-cream-100 text-gold-600 flex items-center justify-center mx-auto mb-3 shadow-sm">
             <i data-lucide="shopping-bag" class="w-6 h-6"></i>
           </div>
-          <h4 class="font-serif text-lg font-bold text-forest-950">Your Inquiry List is empty</h4>
+          <h4 class="font-serif text-lg font-bold text-forest-950">Your Cart is empty</h4>
           <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Add any dry fruits, dates, or chocolates from the catalog to send one organized order message to Goodness Grove.</p>
         </div>
       `;
@@ -608,7 +630,7 @@
       updateCounters();
       renderBasket();
       renderProducts();
-      showToast('Inquiry List cleared');
+      showToast('Cart cleared');
     });
 
     // Item modal controls
