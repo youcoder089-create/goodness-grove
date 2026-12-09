@@ -352,7 +352,6 @@
     const totalQty = state.basket.reduce((sum, item) => sum + item.qty, 0);
     const badge = document.getElementById('basketCountBadge');
     badge.textContent = totalQty;
-    document.getElementById('mobileBasketCount').textContent = totalQty;
     const summaryPill = document.getElementById('basketSummaryPill');
     if (summaryPill) summaryPill.textContent = `${totalQty} ${totalQty === 1 ? 'pack' : 'packs'}`;
     if (animate) {
@@ -506,13 +505,11 @@
     document.body.classList.remove('overflow-hidden');
   }
 
-  // Sync Search Inputs
+  // Sync Search Input
   function applySearch(val, scrollToCatalog) {
     state.search = val;
     const catInput = document.getElementById('catalogSearchInput');
-    const heroInput = document.getElementById('heroSearchInput');
-    if (catInput.value !== val) catInput.value = val;
-    if (heroInput.value !== val) heroInput.value = val;
+    if (catInput && catInput.value !== val) catInput.value = val;
     // If user searches from hero/catalog while a restrictive category is active and gets 0 matches, switch to All Items automatically
     if (val.trim() !== '' && state.category !== 'All Items') {
       const matchesInCategory = getFilteredProducts().length;
@@ -534,7 +531,6 @@
     state.onlyFavorites = false;
     state.sort = 'featured';
     document.getElementById('catalogSearchInput').value = '';
-    document.getElementById('heroSearchInput').value = '';
     document.getElementById('sortSelect').value = 'featured';
     updateCounters();
     renderCategoryTabs();
@@ -553,9 +549,8 @@
       });
     });
 
-    // Search (live input + keyboard clear + Find button + mobile keyboard Search key)
+    // Search (single catalog search bar: live input + keyboard clear + Find button + mobile keyboard Search key)
     const catSearchInput = document.getElementById('catalogSearchInput');
-    const heroSearchInput = document.getElementById('heroSearchInput');
 
     catSearchInput.addEventListener('input', (e) => {
       applySearch(e.target.value, false);
@@ -567,18 +562,6 @@
       e.preventDefault();
       catSearchInput.blur();
       applySearch(catSearchInput.value, true);
-    });
-
-    heroSearchInput.addEventListener('input', (e) => {
-      applySearch(e.target.value, false);
-    });
-    heroSearchInput.addEventListener('search', (e) => {
-      applySearch(e.target.value, false);
-    });
-    document.getElementById('heroSearchForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      heroSearchInput.blur();
-      applySearch(heroSearchInput.value, true);
     });
     document.querySelectorAll('.quick-search-chip').forEach(chip => {
       chip.addEventListener('click', () => applySearch(chip.dataset.quickSearch, true));
@@ -600,7 +583,6 @@
 
     // Basket controls
     document.getElementById('openBasketBtn').addEventListener('click', openBasket);
-    document.getElementById('mobileOpenBasketBtn').addEventListener('click', openBasket);
     document.getElementById('closeBasketBtn').addEventListener('click', closeBasket);
     document.getElementById('basketOverlay').addEventListener('click', (e) => {
       if (e.target.id === 'basketOverlay') closeBasket();
