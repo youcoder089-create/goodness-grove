@@ -32,7 +32,14 @@ window.GOODNESS_GROVE = (function () {
       id: 'badam-american',
       name: 'Badam American',
       category: 'Nuts & Walnuts',
-      image: 'images/products/badam-american.jpg',
+      image: 'images/products/badam-american-500g.jpg',
+      isPouch: true,
+      packImages: {
+        '250g': 'images/products/badam-american-250g.jpg',
+        '500g': 'images/products/badam-american-500g.jpg',
+        '1 kg': 'images/products/badam-american-1kg.jpg',
+        'Bulk': 'images/products/badam-american-1kg.jpg'
+      },
       tagline: 'Sweet, uniform California-style almonds ideal for daily soaking.',
       aliases: 'almonds california badam'
     },
@@ -88,7 +95,14 @@ window.GOODNESS_GROVE = (function () {
       id: 'kaju-1',
       name: 'Kaju 1',
       category: 'Nuts & Walnuts',
-      image: 'images/products/kaju-1.jpg',
+      image: 'images/products/kaju-1-500g.jpg',
+      isPouch: true,
+      packImages: {
+        '250g': 'images/products/kaju-1-250g.jpg',
+        '500g': 'images/products/kaju-1-500g.jpg',
+        '1 kg': 'images/products/kaju-1-1kg.jpg',
+        'Bulk': 'images/products/kaju-1-1kg.jpg'
+      },
       tagline: 'Creamy, whole top-grade cashews with a rich buttery crunch.',
       aliases: 'cashew nuts whole kaju'
     },

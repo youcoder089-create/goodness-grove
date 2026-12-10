@@ -2,6 +2,14 @@
 (function () {
   const { SELLERS, PACK_SIZES, ICONS, PRODUCTS, CATEGORIES } = window.GOODNESS_GROVE;
 
+  // Resolve weight-specific branded pouch image when available
+  function getProductImage(product, packSize) {
+    if (product && product.packImages && product.packImages[packSize]) {
+      return product.packImages[packSize];
+    }
+    return product ? product.image : '';
+  }
+
   // App State
   let state = {
     search: '',
@@ -184,6 +192,13 @@
 
       const packItem = state.basket.find(b => b.id === product.id && b.packSize === selectedPack);
       const packQty = packItem ? packItem.qty : 0;
+      const cardImage = getProductImage(product, selectedPack);
+      const imgClasses = product.isPouch
+        ? 'w-full h-full object-contain p-1.5 group-hover:scale-105 transition-transform duration-300'
+        : 'w-full h-full object-cover group-hover:scale-105 transition-transform duration-300';
+      const imgBg = product.isPouch
+        ? 'bg-gradient-to-b from-cream-50 to-cream-100'
+        : 'bg-cream-100';
 
       return `
         <article class="card-hover rounded-2xl overflow-hidden flex flex-col border-2 ${
@@ -191,8 +206,8 @@
             ? 'border-emerald-600 ring-2 ring-emerald-500/20 bg-emerald-50/35 shadow-md'
             : 'border-cream-100 bg-white'
         } ${justAdded ? 'card-just-added' : ''}">
-          <div class="relative aspect-[16/11] bg-cream-100 overflow-hidden group cursor-pointer open-modal-trigger" data-id="${product.id}">
-            <img src="${product.image}" alt="${product.name}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <div class="relative aspect-[16/11] ${imgBg} overflow-hidden group cursor-pointer open-modal-trigger" data-id="${product.id}">
+            <img src="${cardImage}" alt="${product.name} ${selectedPack}" loading="lazy" decoding="async" class="${imgClasses}" />
             <span class="hidden sm:inline-block absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-forest-950/85 text-gold-300 text-[11px] font-semibold">
               ${product.category}
             </span>
@@ -391,7 +406,7 @@
       if (!prod) return '';
       return `
         <div class="p-3 rounded-2xl bg-white border border-cream-100 flex items-center gap-3 shadow-sm">
-          <img src="${prod.image}" alt="${prod.name}" class="w-16 h-12 rounded-xl object-cover shrink-0" />
+          <img src="${getProductImage(prod, item.packSize)}" alt="${prod.name} ${item.packSize}" class="w-16 h-12 rounded-xl ${prod.isPouch ? 'object-contain bg-cream-50 p-0.5' : 'object-cover'} shrink-0" />
           <div class="flex-1 min-w-0">
             <p class="font-semibold text-forest-950 text-sm truncate">${prod.name}</p>
             <p class="text-xs text-gold-600 font-medium">${item.packSize}</p>
@@ -442,8 +457,10 @@
     state.modalPack = state.selectedPackByProduct[productId] || '500g';
     state.modalQty = 1;
 
-    document.getElementById('modalImage').src = prod.image;
-    document.getElementById('modalImage').alt = prod.name;
+    const mImg = document.getElementById('modalImage');
+    mImg.src = getProductImage(prod, state.modalPack);
+    mImg.alt = `${prod.name} ${state.modalPack}`;
+    mImg.className = prod.isPouch ? 'w-full h-full object-contain bg-forest-900/95 p-2' : 'w-full h-full object-cover';
     document.getElementById('modalCategory').textContent = prod.category;
     document.getElementById('modalTitle').textContent = prod.name;
     document.getElementById('modalDesc').textContent = prod.tagline;
@@ -464,6 +481,12 @@
     if (!prod) return;
 
     document.getElementById('modalQtyValue').textContent = state.modalQty;
+    const mImg = document.getElementById('modalImage');
+    if (mImg) {
+      mImg.src = getProductImage(prod, state.modalPack);
+      mImg.alt = `${prod.name} ${state.modalPack}`;
+      mImg.className = prod.isPouch ? 'w-full h-full object-contain bg-forest-900/95 p-2' : 'w-full h-full object-cover';
+    }
     const packWrap = document.getElementById('modalPackOptions');
     packWrap.innerHTML = PACK_SIZES.map(sz => `
       <button
